@@ -1,0 +1,29 @@
+{
+  "name": "job-portal",
+  "version": "1.0.0",
+  "description": "Full Stack Job Portal Application",
+  "main": "backend/index.js",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build",
+    "start": "cd backend && npm install && npm start",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "vercel-build": "cd frontend && npm install && npm run build"
+  },
+  "keywords": [
+    "job-portal",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express",
+    "full-stack"
+  ],
+  "author": "Razique Hasan",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
